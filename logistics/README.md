@@ -2,6 +2,8 @@
 
 # ERPsim Co-pilot: Logistics Sustainability
 
+> **Built for version 3 of ERPsim Logistics Sustainability.** For another version or game, read [ADAPT.md](https://github.com/markfourman/ERPSIM_Copilot/blob/main/ADAPT.md) first.
+
 *Part of [ERPsim Co-pilot](../README.md). Built by Mark Fourmanovskis, who is not a programmer, with AI coding help from Anthropic's Claude and Google's Gemini.*
 
 **A live advisor for the SAP ERPsim Logistics Sustainability game (with disruptors).** It reads the game's OData feed

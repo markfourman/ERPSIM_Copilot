@@ -27,7 +27,7 @@ ASSETS = ROOT / "assets"
 # ---------------------------------------------------------------- light / dark (remembered in history/ui_prefs.json)
 PREFS = ledger.load_ui(S0.history_dir)
 if "dark" not in ss:
-    ss.dark = bool(PREFS.get("dark", False))
+    ss.dark = bool(PREFS.get("dark", True))
 _want = "dark" if ss.dark else "light"
 THEMES = {"light": {"base": "light", "primaryColor": "#2E6B5B", "backgroundColor": "#FFFFFF",
                     "secondaryBackgroundColor": "#EEF3F1", "textColor": "#1C2B33"},
@@ -317,7 +317,7 @@ h1, h2 = st.columns([5, 1], vertical_alignment="center")
 logos, missing_logos = ui.logo_block(ASSETS)
 team = cond["values"].get("team", "E")
 h1.markdown(f"<div class='hdr'>{logos}<div><div class='title'>ERPsim Co-pilot · Manufacturing</div>"
-            f"<div class='subtitle'>Team {html.escape(team)} · muesli game · advisory only: you make every SAP entry"
+            f"<div class='subtitle'>Team {html.escape(team)} · Manufacturing Extended, for game version 3 · advisory only: you make every SAP entry"
             "</div></div></div>", unsafe_allow_html=True)
 h2.toggle("Dark mode", value=ss.dark, key="dark_toggle", on_change=_toggle_theme)
 

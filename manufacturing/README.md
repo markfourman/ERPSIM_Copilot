@@ -2,6 +2,8 @@
 
 # ERPsim Co-pilot · Manufacturing (muesli) edition
 
+> **Built for version 3 of ERPsim Manufacturing Extended.** For another version or game, read [ADAPT.md](https://github.com/markfourman/ERPSIM_Copilot/blob/main/ADAPT.md) first.
+
 **A live advisor for the SAP ERPsim Manufacturing game.** It reads your game's OData feed and tells you what to make
 next, how much, what to charge and which recipe to use, in plain words, with the exact numbers to copy into SAP.
 Same look and routine as the Logistics co-pilot (dark mode, Do-now cards, copy boxes, timer, AI brief).

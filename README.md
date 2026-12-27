@@ -9,11 +9,15 @@ make and ship next, in plain words, with the reason and the exact numbers to typ
 
 No install needed. Move through the game day by day and see what the co-pilot says.
 
-| Logistics Sustainability | Manufacturing (muesli) |
+> [!IMPORTANT]
+> **Built for version 3 of these two ERPsim games: Manufacturing Extended and Logistics Sustainability.** Using another version or
+> another game? You'll need to adjust it first. See [ADAPT.md](ADAPT.md).
+
+| Logistics Sustainability | Manufacturing Extended (muesli) |
 |---|---|
 | ![Logistics edition](assets/logistics-dark.webp) | ![Manufacturing edition](assets/manufacturing-dark.webp) |
 | Prices, purchase orders, truck targets, carbon tax, and disruptions found in the data | Prices, demand forecasts, production batches, recipes, materials, capacity and loans |
-| [Open the folder](logistics) · release 9 | [Open the folder](manufacturing) · release 3 |
+| **[Download](https://markfourman.github.io/ERPSIM_Copilot/downloads/erpsim-copilot-logistics.zip)** · [open the folder](logistics) · release 9 | **[Download](https://markfourman.github.io/ERPSIM_Copilot/downloads/erpsim-copilot-manufacturing.zip)** · [open the folder](manufacturing) · release 3 |
 
 *Screenshots use made-up sample games.*
 
@@ -24,7 +28,7 @@ to read several reports and decide on prices, orders and stock. I wanted the rep
 
 **Results**
 
-- **2nd place, ERPsim Year-End Cup West 2026** (December 4, 2026), Seneca Polytechnic. This is the co-pilot I built for our team's season.
+- **2nd place, ERPsim Year-End Cup West 2026** (December 4, 2026), Seneca Polytechnic. Our team used this co-pilot in the competition.
 - **December 2, 2026 friendly, six teams:** the team following the co-pilot finished first, with a valuation of €1.60 million
   against €0.68 million for second place.
 
@@ -57,10 +61,16 @@ flowchart LR
 
 **Built with:** Python, pandas, Streamlit, OData, Google Gemini, Excel (Power Query).
 
+## For future Seneca students
+
+You're welcome to use either co-pilot, or to build on it. I used both during our season. Your own strategy notes and practice games
+are what make it better, so ours aren't included. **[Start with ADAPT.md](ADAPT.md)**: it explains which game version this fits,
+what to check first, and where to make changes.
+
 ## Run it yourself
 
-1. Install **Python 3.12** and download this repository (green **Code** button, then **Download ZIP**).
-2. Open the `logistics` or `manufacturing` folder. Keep it out of OneDrive and Google Drive.
+1. Install **Python 3.12** and download the co-pilot for your game (links above).
+2. Unzip it somewhere that isn't OneDrive or Google Drive.
 3. On Windows, double-click `start_copilot.cmd`. The first start takes about five minutes.
 4. Choose **Saved game** and pick the file in `sample_data/` to look around without a login.
 

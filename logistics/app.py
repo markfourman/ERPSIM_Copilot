@@ -34,7 +34,7 @@ NAMES = {p["key"]: p["name"] for p in PRODUCTS}
 
 # ---------------------------------------------------------------- light / dark (remembered in history/ui_prefs.json)
 if "dark" not in ss:
-    ss.dark = bool(ledger.load_ui(S.history_dir).get("dark", False))
+    ss.dark = bool(ledger.load_ui(S.history_dir).get("dark", True))
 _want = "dark" if ss.dark else "light"
 THEMES = {"light": {"base": "light", "primaryColor": "#2E6B5B", "backgroundColor": "#FFFFFF",
                     "secondaryBackgroundColor": "#EEF3F1", "textColor": "#1C2B33"},
@@ -210,7 +210,7 @@ with st.sidebar:
 h1, h2 = st.columns([5, 1], vertical_alignment="center")
 logos, missing_logos = ui.logo_block(ASSETS)
 h1.markdown(f"<div class='hdr'>{logos}<div><div class='title'>ERPsim Co-pilot · Logistics Sustainability</div>"
-            f"<div class='subtitle'>Team {html.escape(S.rules.team)} · Year-End Cup, Dec 4 2026 · advisory only: "
+            f"<div class='subtitle'>Team {html.escape(S.rules.team)} · for game version 3 · advisory only: "
             "you make every SAP entry</div></div></div>", unsafe_allow_html=True)
 h2.toggle("Dark mode", value=ss.dark, key="dark_toggle", on_change=_toggle_theme)
 
