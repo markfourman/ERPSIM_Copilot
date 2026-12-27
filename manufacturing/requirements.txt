@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+pyyaml>=6.0
+openpyxl>=3.1
+google-genai>=2.30      # chat with Google Gemini (free tier; current 3.x models and AQ. keys)
+streamlit>=1.50         # live mode uses st.fragment(run_every=...) and width="stretch"
+altair>=5.0             # Overview charts (comes with Streamlit)
+python-dotenv>=1.0
+pytest>=8.0
+# anthropic>=0.40       # only if you switch the chat to Claude (COPILOT_PROVIDER=claude)

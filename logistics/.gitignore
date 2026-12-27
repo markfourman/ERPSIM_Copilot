@@ -1,0 +1,11 @@
+# your secrets and your edge stay on your laptop
+.env
+config.yaml
+memory/private/*
+!memory/private/.gitkeep
+history/*
+!history/README.md
+__pycache__/
+.pytest_cache/
+.venv/
+~$*.xlsx
