@@ -80,4 +80,4 @@ Claude and Google's Gemini.
 
 MIT licence. Not affiliated with SAP, ERPsim or HEC Montréal. Check with your instructor before using an advisory tool in a competition.
 
-*The first version (November 2026) is kept under the tag [`release-1-original`](https://github.com/markfourman/ERPSIM_Copilot/tree/release-1-original).*
+*The first version (November 2026) [is still here](https://github.com/markfourman/ERPSIM_Copilot/tree/30c2a1b6d6fd6db86a5fd9e1f23b712daca06249).*
