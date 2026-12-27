@@ -1,6 +1,7 @@
 # Use it for your game, or build on it
 
-For Seneca students, or anyone else who wants a starting point.
+For Seneca students, or anyone else who wants a starting point. **These come as they are: I won't be updating them or giving support.**
+New here? Do [START-HERE.md](START-HERE.md) first. This page tells you (or your Claude) what to change.
 
 ## Which game it fits
 

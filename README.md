@@ -61,21 +61,20 @@ flowchart LR
 
 **Built with:** Python, pandas, Streamlit, OData, Google Gemini, Excel (Power Query).
 
-## For future Seneca students
+## Playing ERPsim? Take one and make it yours
 
-You're welcome to use either co-pilot, or to build on it. I used both during our season. Your own strategy notes and practice games
-are what make it better, so ours aren't included. **[Start with ADAPT.md](ADAPT.md)**: it explains which game version this fits,
-what to check first, and where to make changes.
+> [!WARNING]
+> **These come as they are. I won't be updating them or giving support.** Download one, upload it to your own Claude, and have
+> Claude adjust it for your game and settings.
 
-## Run it yourself
+1. **Download** the co-pilot closest to your game (links above).
+2. **Upload the zip to your Claude** with your job aid, and paste the ready-made prompt from [START-HERE.md](START-HERE.md).
+3. **Get Python 3.12.** Required: the app runs on it.
+4. **Get a free Gemini API key.** Required for the AI chat and daily brief.
+5. **Start it** with the sample game, then try a practice game before a real one.
 
-1. Install **Python 3.12** and download the co-pilot for your game (links above).
-2. Unzip it somewhere that isn't OneDrive or Google Drive.
-3. On Windows, double-click `start_copilot.cmd`. The first start takes about five minutes.
-4. Choose **Saved game** and pick the file in `sample_data/` to look around without a login.
-
-For a live game you need your own ERPsim login and feed address. Each folder has a full guide:
-[logistics](logistics/README.md) · [manufacturing](manufacturing/README.md).
+**[START-HERE.md](START-HERE.md) has every step**, with links. [ADAPT.md](ADAPT.md) lists what to change and where.
+Ours was tuned with our own strategy notes and practice games, which aren't included.
 
 ## What's not here
 
